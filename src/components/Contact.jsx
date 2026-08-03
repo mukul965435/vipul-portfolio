@@ -9,7 +9,7 @@ export default function Contact() {
     name: '',
     email: '',
     phone: '',
-    subject: 'Executive Collaboration / Hiring',
+    subject: 'Professional Collaboration / Hiring',
     message: ''
   });
 
@@ -42,7 +42,7 @@ export default function Contact() {
         name: '',
         email: '',
         phone: '',
-        subject: 'Executive Collaboration / Hiring',
+        subject: 'Professional Collaboration / Hiring',
         message: ''
       });
     }, 5000);
@@ -55,13 +55,13 @@ export default function Contact() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-100 dark:bg-blue-950/80 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-300 text-xs font-bold uppercase tracking-wider">
-            Executive Inquiries
+            Direct Inquiries
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
             Get In <span className="text-gradient">Touch</span>
           </h2>
           <p className="text-slate-700 dark:text-slate-200 text-base sm:text-lg font-medium">
-            Interested in operations leadership, logistics consulting, or executive management roles? Send a message directly.
+            Interested in operations leadership, logistics consulting, or management roles? Send a message directly.
           </p>
         </div>
 
@@ -186,7 +186,7 @@ export default function Contact() {
             transition={{ duration: 0.5 }}
           >
             <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-2">
-              Send an Executive Message
+              Send a Direct Message
             </h3>
             <p className="text-slate-700 dark:text-slate-200 text-sm font-medium mb-6">
               Fill out the details below to start a conversation regarding management opportunities, supply chain consultations, or business inquiries.
@@ -247,7 +247,7 @@ export default function Contact() {
                     </label>
                     <input
                       type="tel"
-                      placeholder="+91 98765 00000"
+                      placeholder="+91 70115 63634"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 shadow-sm"
@@ -263,10 +263,10 @@ export default function Contact() {
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 shadow-sm"
                     >
-                      <option value="Executive Collaboration / Hiring">Executive Hiring / Opportunity</option>
+                      <option value="Professional Collaboration / Hiring">Management Opportunity / Hiring</option>
                       <option value="Logistics & Supply Chain Consulting">Logistics & Supply Chain Consulting</option>
                       <option value="E-Waste & Recycling Partnership">E-Waste & Recycling Partnership</option>
-                      <option value="General Inquiry">General Executive Inquiry</option>
+                      <option value="General Inquiry">General Inquiry</option>
                     </select>
                   </div>
                 </div>

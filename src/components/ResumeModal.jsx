@@ -39,7 +39,7 @@ ${achievements.map(a => `• ${a.title}: ${a.description}`).join('\n')}
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', 'Vipul_Kumar_Executive_Resume.txt');
+    link.setAttribute('download', 'Vipul_Kumar_Resume.txt');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -63,7 +63,7 @@ ${achievements.map(a => `• ${a.title}: ${a.description}`).join('\n')}
                 VK
               </div>
               <div>
-                <h3 className="font-extrabold text-base">VIPUL KUMAR — Executive Resume CV</h3>
+                <h3 className="font-extrabold text-base">VIPUL KUMAR — Professional Resume CV</h3>
                 <p className="text-xs text-slate-300 font-medium">Operations & Logistics Professional</p>
               </div>
             </div>
@@ -127,7 +127,7 @@ ${achievements.map(a => `• ${a.title}: ${a.description}`).join('\n')}
             {/* Summary */}
             <div>
               <h3 className="text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider border-b border-blue-500/40 pb-1 mb-2">
-                Executive Profile Summary
+                Professional Profile Summary
               </h3>
               <p className="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed font-medium">
                 {personalInfo.shortIntro}

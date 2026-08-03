@@ -25,7 +25,7 @@ export default function About() {
             About <span className="text-gradient">Vipul Kumar</span>
           </h2>
           <p className="text-slate-700 dark:text-slate-200 text-base sm:text-lg font-medium">
-            Strategic operations executive with over a decade of hands-on expertise building efficient supply chains, circular economy networks, and high-performing logistical workflows.
+            Strategic operations manager with over a decade of hands-on expertise building efficient supply chains, circular economy networks, and high-performing logistical workflows.
           </p>
         </div>
 
@@ -74,7 +74,7 @@ export default function About() {
           >
             <h3 className="text-2xl font-black text-slate-900 dark:text-white flex items-center gap-3">
               <span className="w-2 h-8 rounded-full bg-blue-600 inline-block" />
-              Executive Profile & Operational Philosophy
+              Professional Profile & Operational Philosophy
             </h3>
 
             <p className="text-slate-700 dark:text-slate-200 leading-relaxed text-base">

@@ -4,8 +4,8 @@ export const personalInfo = {
   tagline: "Driving Operational Excellence & Supply Chain Optimization Across India",
   headline: "13+ Years of Experience in Operations, Logistics, E-Waste Management & Business Operations",
   shortIntro: "Experienced operations professional with expertise in logistics management, inventory control, procurement, compliance, customer relationship management, route planning, and business operations. Passionate about optimizing processes, leading high-performance teams, and delivering operational excellence.",
-  email: "vipulkumar.ops@gmail.com",
-  phone: "+91 98765 43210",
+  email: "vipulkumardaksh@gmail.com",
+  phone: "+91 7011563634",
   location: "Delhi NCR / Greater Noida, India",
   linkedin: "https://linkedin.com/in/vipulkumar-operations",
   yearsExperience: 13,
@@ -60,7 +60,7 @@ export const experiences = [
     period: "Dec 2023 – Present",
     status: "Current Role",
     location: "Delhi NCR, India",
-    type: "Full-time Executive",
+    type: "Full-time Manager",
     description: "Leading end-to-end operational strategy, circular economy logistics, and compliant e-waste processing.",
     responsibilities: [
       "End-to-end logistics operations management across regional hub networks.",
@@ -143,7 +143,7 @@ export const experiences = [
     responsibilities: [
       "Streamlined complaint management workflow with 98% resolution compliance.",
       "Workforce coordination across multi-shift service desk teams.",
-      "Generated daily & weekly MIS reports for executive operational reviews.",
+      "Generated daily & weekly MIS reports for managerial operational reviews.",
       "Performance tracking and SLA benchmarking across team deliverables."
     ],
     highlights: ["MIS Analytics", "Workforce Scheduling", "Escalation Control"]

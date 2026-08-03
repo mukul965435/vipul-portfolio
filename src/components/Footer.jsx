@@ -22,7 +22,7 @@ export default function Footer({ onOpenResume }) {
               </div>
               <div>
                 <span className="font-extrabold text-xl tracking-tight block">VIPUL KUMAR</span>
-                <span className="text-xs text-blue-400 font-semibold uppercase tracking-wider block">Operations & Supply Chain Executive</span>
+                <span className="text-xs text-blue-400 font-semibold uppercase tracking-wider block">Operations & Supply Chain Manager</span>
               </div>
             </div>
 
@@ -36,7 +36,7 @@ export default function Footer({ onOpenResume }) {
                 className="flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow transition-colors"
               >
                 <FileText className="w-4 h-4" />
-                <span>Executive CV</span>
+                <span>Resume CV</span>
               </button>
 
               <a
@@ -70,7 +70,7 @@ export default function Footer({ onOpenResume }) {
           {/* Direct Reach */}
           <div className="md:col-span-4 space-y-3">
             <h4 className="text-sm font-bold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
-              Executive Reach
+              Direct Reach
             </h4>
             <div className="space-y-3 text-xs text-slate-400">
               <div className="flex items-center gap-3">

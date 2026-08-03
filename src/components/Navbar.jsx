@@ -69,7 +69,7 @@ export default function Navbar({ darkMode, setDarkMode, onOpenResume }) {
                 VIPUL KUMAR
               </span>
               <span className="text-[10px] font-semibold text-blue-600 dark:text-blue-400 tracking-wider uppercase block mt-0.5">
-                Operations Executive
+                Operations Manager
               </span>
             </div>
           </a>

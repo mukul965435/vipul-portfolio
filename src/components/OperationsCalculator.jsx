@@ -24,7 +24,7 @@ export default function OperationsCalculator() {
         <div className="lg:col-span-6 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-xs font-bold uppercase tracking-wider border border-blue-500/30">
             <Calculator className="w-3.5 h-3.5" />
-            Executive Value Simulator
+            Operations Value Simulator
           </div>
 
           <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
