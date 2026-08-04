@@ -98,7 +98,7 @@ export const experiences = [
   },
   {
     id: 3,
-    role: "Logistics Operations Executive",
+    role: "Logistics Operations Manager",
     company: "Lynkit Solutions",
     period: "Aug 2020 – Mar 2022",
     status: "Completed",
@@ -150,7 +150,7 @@ export const experiences = [
   },
   {
     id: 6,
-    role: "Finance Executive",
+    role: "Finance Manager",
     company: "IndusInd Bank",
     period: "Nov 2012 – Sep 2015",
     status: "Completed",
